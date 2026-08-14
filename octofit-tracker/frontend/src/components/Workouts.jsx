@@ -1,6 +1,10 @@
 import { useState, useEffect } from 'react';
 import { apiClient } from '../api';
 
+/**
+ * Workouts Component
+ * Fetches workouts from: https://${VITE_CODESPACE_NAME}-8000.app.github.dev/api/workouts
+ */
 export default function Workouts() {
   const [workouts, setWorkouts] = useState([]);
   const [loading, setLoading] = useState(true);

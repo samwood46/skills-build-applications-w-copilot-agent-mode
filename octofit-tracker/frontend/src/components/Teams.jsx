@@ -1,6 +1,10 @@
 import { useState, useEffect } from 'react';
 import { apiClient } from '../api';
 
+/**
+ * Teams Component
+ * Fetches teams from: https://${VITE_CODESPACE_NAME}-8000.app.github.dev/api/teams
+ */
 export default function Teams() {
   const [teams, setTeams] = useState([]);
   const [loading, setLoading] = useState(true);
