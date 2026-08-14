@@ -20,7 +20,7 @@ app.use(express_1.default.json());
 const getApiUrl = () => {
     const codespaceName = process.env.CODESPACE_NAME;
     if (codespaceName) {
-        return `https://${codespaceName}-8000.preview.app.github.dev/api`;
+        return `https://${codespaceName}-8000.app.github.dev/api`;
     }
     const host = process.env.API_HOST || 'localhost';
     return `http://${host}:${port}/api`;
